@@ -53,9 +53,7 @@ most of the Networks such as Ethereum, BSC, Polygon, Gnosis, Fantom, Avalanche, 
 - [Base](#base)
 - [Scroll](#scroll)
 - [Kava](#kava)
-- 
 - [HyperEVM (Hyperliquid)](#hyperevm-hyperliquid)
-
 - [Contributors](#contributors)
 
 
