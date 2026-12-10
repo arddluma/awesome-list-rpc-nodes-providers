@@ -53,6 +53,9 @@ most of the Networks such as Ethereum, BSC, Polygon, Gnosis, Fantom, Avalanche, 
 - [Base](#base)
 - [Scroll](#scroll)
 - [Kava](#kava)
+- 
+- [HyperEVM (Hyperliquid)](#hyperevm-hyperliquid)
+
 - [Contributors](#contributors)
 
 
@@ -843,6 +846,15 @@ Besides providing easy-to-integrate and scalable blockchain APIs, Infura empower
 
 **Public Endpoints:**
 - [https://chainstack.com/labs/#kava](https://chainstack.com/labs/#kava)
+
+## HyperEVM (Hyperliquid)
+
+**Providers:**
+
+1. JENSEN HyperEVM RPC - [https://jensen.meme/rpc](https://jensen.meme/rpc)
+
+**Public Endpoints:**
+- [https://rpc.hyperliquid.xyz/evm](https://rpc.hyperliquid.xyz/evm)
 
 ## Contributors
 
