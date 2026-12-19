@@ -225,7 +225,7 @@ Besides providing easy-to-integrate and scalable blockchain APIs, Infura empower
 - [https://rpc.ankr.com/solana](https://rpc.ankr.com/solana)
 - [https://solana.api.onfinality.io/public](https://solana.api.onfinality.io/public)
 - [https://solana.drpc.org](https://solana.drpc.org)
-- [https://services.carbium.sh](https://services.carbium.sh)
+- [services.carbium.sh](https://www.carbium.io/rpc/free-solana-rpc)
 
 **Spin up your own node:**
 
