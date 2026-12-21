@@ -63,6 +63,9 @@ most of the Networks such as Ethereum, BSC, Polygon, Gnosis, Fantom, Avalanche, 
 - [Mantle](#mantle)
 - [TON](#ton)
 - [TRON](#tron)
+- [Arc](#arc)
+- [Monad](#monad)
+- [Zcash](#zcash)
 - [Contributors](#contributors)
 
 
@@ -274,6 +277,7 @@ Besides providing easy-to-integrate and scalable blockchain APIs, Infura empower
 - [https://avalanche.publicnode.com](https://avalanche.publicnode.com)
 - [https://avalanche.drpc.org](https://avalanche.drpc.org)
 - [https://public.stackup.sh/api/v1/node/avalanche-mainnet](https://public.stackup.sh/api/v1/node/avalanche-mainnet)
+- [https://public-avax-mainnet.rpcnode.dev](https://public-avax-mainnet.rpcnode.dev)
 
 **Spin up your own node:**
 
@@ -919,6 +923,7 @@ Besides providing easy-to-integrate and scalable blockchain APIs, Infura empower
 
 - [https://public-ton-mainnet.rpcnode.dev](https://public-ton-mainnet.rpcnode.dev) (mainnet)
 - [https://public-ton-testnet.rpcnode.dev](https://public-ton-testnet.rpcnode.dev) (testnet)
+- [https://public-ton-rpcnodetest.rpcnode.dev](https://public-ton-rpcnodetest.rpcnode.dev) (RpcNode Testnet, separate from TON testnet)
 
 ## TRON
 
@@ -926,6 +931,25 @@ Besides providing easy-to-integrate and scalable blockchain APIs, Infura empower
 
 - [https://public-tron-mainnet.rpcnode.dev](https://public-tron-mainnet.rpcnode.dev) (mainnet)
 - [https://public-tron-nile.rpcnode.dev](https://public-tron-nile.rpcnode.dev) (nile)
+
+## Arc
+
+**Public Endpoints:**
+
+- [https://public-arc-mainnet.rpcnode.dev](https://public-arc-mainnet.rpcnode.dev) (mainnet)
+- [https://public-arc-testnet.rpcnode.dev](https://public-arc-testnet.rpcnode.dev) (testnet)
+
+## Monad
+
+**Public Endpoints:**
+
+- [https://public-monad-mainnet.rpcnode.dev](https://public-monad-mainnet.rpcnode.dev) (mainnet)
+
+## Zcash
+
+**Public Endpoints:**
+
+- [https://public-zcash-mainnet.rpcnode.dev](https://public-zcash-mainnet.rpcnode.dev) (mainnet)
 
 ## Contributors
 
