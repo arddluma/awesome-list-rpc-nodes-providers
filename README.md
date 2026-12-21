@@ -53,6 +53,19 @@ most of the Networks such as Ethereum, BSC, Polygon, Gnosis, Fantom, Avalanche, 
 - [Base](#base)
 - [Scroll](#scroll)
 - [Kava](#kava)
+- [Bitcoin](#bitcoin)
+- [Bitcoin Cash](#bitcoin-cash)
+- [Bittensor](#bittensor)
+- [Dash](#dash)
+- [Dogecoin](#dogecoin)
+- [Ethereum Classic](#ethereum-classic)
+- [Litecoin](#litecoin)
+- [Mantle](#mantle)
+- [TON](#ton)
+- [TRON](#tron)
+- [Arc](#arc)
+- [Monad](#monad)
+- [Zcash](#zcash)
 - [Contributors](#contributors)
 
 
@@ -160,6 +173,7 @@ Besides providing easy-to-integrate and scalable blockchain APIs, Infura empower
 - [https://eth.merkle.io](https://eth.merkle.io)
 - [https://eth.drpc.org](https://eth.drpc.org)
 - [https://public.stackup.sh/api/v1/node/ethereum-mainnet](https://public.stackup.sh/api/v1/node/ethereum-mainnet)
+- [https://public-ethereum-mainnet.rpcnode.dev](https://public-ethereum-mainnet.rpcnode.dev)
 
 **Spin up your own node:**
 
@@ -194,6 +208,8 @@ Besides providing easy-to-integrate and scalable blockchain APIs, Infura empower
 - [https://bsc.publicnode.com](https://bsc.publicnode.com)
 - [https://bsc.drpc.org](https://bsc.drpc.org)
 - [https://public.stackup.sh/api/v1/node/bsc-mainnet](https://public.stackup.sh/api/v1/node/bsc-mainnet)
+- [https://public-bsc-mainnet.rpcnode.dev](https://public-bsc-mainnet.rpcnode.dev) (mainnet)
+- [https://public-bsc-testnet.rpcnode.dev](https://public-bsc-testnet.rpcnode.dev) (testnet)
 
 **WebSocket:**
 
@@ -225,6 +241,7 @@ Besides providing easy-to-integrate and scalable blockchain APIs, Infura empower
 - [https://rpc.ankr.com/solana](https://rpc.ankr.com/solana)
 - [https://solana.api.onfinality.io/public](https://solana.api.onfinality.io/public)
 - [https://solana.drpc.org](https://solana.drpc.org)
+- [https://public-solana-mainnet.rpcnode.dev](https://public-solana-mainnet.rpcnode.dev)
 
 **Spin up your own node:**
 
@@ -260,6 +277,7 @@ Besides providing easy-to-integrate and scalable blockchain APIs, Infura empower
 - [https://avalanche.publicnode.com](https://avalanche.publicnode.com)
 - [https://avalanche.drpc.org](https://avalanche.drpc.org)
 - [https://public.stackup.sh/api/v1/node/avalanche-mainnet](https://public.stackup.sh/api/v1/node/avalanche-mainnet)
+- [https://public-avax-mainnet.rpcnode.dev](https://public-avax-mainnet.rpcnode.dev)
 
 **Spin up your own node:**
 
@@ -303,6 +321,7 @@ Besides providing easy-to-integrate and scalable blockchain APIs, Infura empower
 - [https://polygon.api.onfinality.io/public](https://polygon.api.onfinality.io/public)
 - [https://polygon.drpc.org](https://polygon.drpc.org)
 - [https://public.stackup.sh/api/v1/node/polygon-mainnet](https://public.stackup.sh/api/v1/node/polygon-mainnet)
+- [https://public-matic-mainnet.rpcnode.dev](https://public-matic-mainnet.rpcnode.dev)
 
 **WebSocket:**
 
@@ -545,6 +564,7 @@ Besides providing easy-to-integrate and scalable blockchain APIs, Infura empower
 - [https://arbitrum.api.onfinality.io/public](https://arbitrum.api.onfinality.io/public)
 - [https://arbitrum.drpc.org](https://arbitrum.drpc.org)
 - [https://public.stackup.sh/api/v1/node/arbitrum-one](https://public.stackup.sh/api/v1/node/arbitrum-one)
+- [https://public-arb-mainnet.rpcnode.dev](https://public-arb-mainnet.rpcnode.dev)
 
 ## Arbitrum Nova
 
@@ -829,6 +849,7 @@ Besides providing easy-to-integrate and scalable blockchain APIs, Infura empower
 **Public Endpoints:**
 - [https://mainnet.base.org](https://mainnet.base.org)
 - [https://public.stackup.sh/api/v1/node/base-mainnet](https://public.stackup.sh/api/v1/node/base-mainnet)
+- [https://public-base-mainnet.rpcnode.dev](https://public-base-mainnet.rpcnode.dev)
 
 ## Scroll
 
@@ -843,6 +864,92 @@ Besides providing easy-to-integrate and scalable blockchain APIs, Infura empower
 
 **Public Endpoints:**
 - [https://chainstack.com/labs/#kava](https://chainstack.com/labs/#kava)
+
+## Bitcoin
+
+**Public Endpoints:**
+
+- [https://public-bitcoin-mainnet.rpcnode.dev](https://public-bitcoin-mainnet.rpcnode.dev) (mainnet)
+
+## Bitcoin Cash
+
+**Public Endpoints:**
+
+- [https://public-bch-mainnet.rpcnode.dev](https://public-bch-mainnet.rpcnode.dev) (mainnet)
+
+## Bittensor
+
+**Public Endpoints:**
+
+- [https://public-bittensor-mainnet.rpcnode.dev](https://public-bittensor-mainnet.rpcnode.dev) (mainnet)
+
+## Dash
+
+**Public Endpoints:**
+
+- [https://public-dash-mainnet.rpcnode.dev](https://public-dash-mainnet.rpcnode.dev) (mainnet)
+- [https://public-dash-testnet.rpcnode.dev](https://public-dash-testnet.rpcnode.dev) (testnet)
+
+## Dogecoin
+
+**Public Endpoints:**
+
+- [https://public-doge-mainnet.rpcnode.dev](https://public-doge-mainnet.rpcnode.dev) (mainnet)
+- [https://public-doge-testnet.rpcnode.dev](https://public-doge-testnet.rpcnode.dev) (testnet)
+
+## Ethereum Classic
+
+**Public Endpoints:**
+
+- [https://public-etc-mainnet.rpcnode.dev](https://public-etc-mainnet.rpcnode.dev) (mainnet)
+- [https://public-etc-mordor.rpcnode.dev](https://public-etc-mordor.rpcnode.dev) (mordor)
+
+## Litecoin
+
+**Public Endpoints:**
+
+- [https://public-litecoin-mainnet.rpcnode.dev](https://public-litecoin-mainnet.rpcnode.dev) (mainnet)
+- [https://public-litecoin-testnet.rpcnode.dev](https://public-litecoin-testnet.rpcnode.dev) (testnet)
+
+## Mantle
+
+**Public Endpoints:**
+
+- [https://public-mantle-mainnet.rpcnode.dev](https://public-mantle-mainnet.rpcnode.dev) (mainnet)
+
+## TON
+
+**Public Endpoints:**
+
+- [https://public-ton-mainnet.rpcnode.dev](https://public-ton-mainnet.rpcnode.dev) (mainnet)
+- [https://public-ton-testnet.rpcnode.dev](https://public-ton-testnet.rpcnode.dev) (testnet)
+- [https://public-ton-rpcnodetest.rpcnode.dev](https://public-ton-rpcnodetest.rpcnode.dev) (RpcNode Testnet, separate from TON testnet)
+
+## TRON
+
+**Public Endpoints:**
+
+- [https://public-tron-mainnet.rpcnode.dev](https://public-tron-mainnet.rpcnode.dev) (mainnet)
+- [https://public-tron-nile.rpcnode.dev](https://public-tron-nile.rpcnode.dev) (nile)
+
+## Arc
+
+**Public Endpoints:**
+
+- [https://public-arc-mainnet.rpcnode.dev](https://public-arc-mainnet.rpcnode.dev) (mainnet)
+- [https://public-arc-testnet.rpcnode.dev](https://public-arc-testnet.rpcnode.dev) (testnet)
+
+## Monad
+
+**Public Endpoints:**
+
+- [https://public-monad-mainnet.rpcnode.dev](https://public-monad-mainnet.rpcnode.dev) (mainnet)
+
+## Zcash
+
+**Public Endpoints:**
+
+- [https://public-zcash-mainnet.rpcnode.dev](https://public-zcash-mainnet.rpcnode.dev) (mainnet)
 
 ## Contributors
 
